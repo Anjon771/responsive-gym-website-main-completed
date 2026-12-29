@@ -1,74 +1,50 @@
 <!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-        <!--=============== FAVICON ===============-->
-        <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
-
-        <!--=============== REMIXICON ===============-->
-        <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
-
-        <!--=============== CSS ===============-->
-        <link rel="stylesheet" href="assets/css/styles.css">
-
-        <title>Responsive gym website - Bedimcode</title>
-    </head>
-    <body>
-        <!--==================== HEADER ====================-->
-        <header class="header" id="header">
-            
-        </header>
-
-        <!--==================== MAIN ====================-->
-        <main class="main">
-            <!--==================== HOME ====================-->
-            <section class="home section" id="home">
-                
-            </section>
-
-            <!--==================== LOGOS ====================-->
-            <section class="logos section">
-                
-            </section>
-
-            <!--==================== PROGRAM ====================-->
-            <section class="program section" id="program">
-                
-            </section>
-
-            <!--==================== CHOOSE US ====================-->
-            <section class="choose section" id="choose">
-                
-            </section>
-
-            <!--==================== PRICING ====================-->
-            <section class="pricing section" id="pricing">
-                
-            </section>
-
-            <!--==================== CALCULATE ====================-->
-            <section class="calculate section">
-                
-            </section>
-        </main>
-
-        <!--==================== FOOTER ====================-->
-        <footer class="footer section" id="footer">
-            
-        </footer>
-
-        <!--========== SCROLL UP ==========-->
-
-
-        <!--=============== SCROLLREVEAL ===============-->
-        <script src=""></script>
-
-        <!--=============== EMAIL JS ===============-->
-        
-        
-        <!--=============== MAIN JS ===============-->
-        <script src="assets/js/main.js"></script>
-    </body>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berotot | Gym</title>
+<meta name="claude:search" content="A gym website where scrolling loads a barbell with coloured plates, with four classes, a BMI calculator and three plans to choose.">
+<meta name="description" content="A gym website where scrolling loads a barbell with coloured plates, with four classes, a BMI calculator and three plans to choose.">
+<link rel="icon" href="img/kettle.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main"><img src="img/kettle.webp" alt="" width="38">Berotot</a>
+  <nav aria-label="Main"><a href="#bar">Load the bar</a><a href="#classes">Classes</a><a href="#bmi">BMI</a><a href="#plans">Plans</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="say"><h1><span><i>Pick it</i></span> <span><i>up again</i></span></h1><p>The only bad workout is the one you didn't do.</p><a class="btn" href="#plans">Choose a plan</a></div>
+  <img src="img/hero.webp" alt="Two people in training clothes lifting dumbbells" width="1100" height="956">
+</div></section>
+<section class="bar" id="bar" data-pin><div class="stage"><div class="wrap">
+  <h2>Load the bar</h2><p class="kg"><strong id="kg">20</strong> kg</p><p id="cap"></p></div>
+  <svg viewBox="0 0 1000 400" aria-hidden="true"><g id="lift"><path id="rod" d="M100 200Q500 200 900 200" /><path class="kn" d="M330 200h90M580 200h90"/><rect class="col" x="298" y="176" width="10" height="48" rx="3"/><rect class="col" x="678" y="176" width="10" height="48" rx="3"/><g id="lp"><g class="pl" data-i="0" style="--d:-1"><rect x="288" y="50" width="22" height="300" rx="5" fill="#d8232f"/></g><g class="pl" data-i="1" style="--d:-1"><rect x="266" y="50" width="19" height="300" rx="5" fill="#2158c9"/></g><g class="pl" data-i="2" style="--d:-1"><rect x="247" y="68" width="16" height="264" rx="5" fill="#f2b705"/></g><g class="pl" data-i="3" style="--d:-1"><rect x="230" y="88" width="14" height="224" rx="5" fill="#1f9d55"/></g><g class="pl" data-i="4" style="--d:-1"><rect x="216" y="116" width="11" height="168" rx="5" fill="#f4f4f4"/></g></g><g id="rp"><g class="pl" data-i="0" style="--d:1"><rect x="690" y="50" width="22" height="300" rx="5" fill="#d8232f"/></g><g class="pl" data-i="1" style="--d:1"><rect x="715" y="50" width="19" height="300" rx="5" fill="#2158c9"/></g><g class="pl" data-i="2" style="--d:1"><rect x="737" y="68" width="16" height="264" rx="5" fill="#f2b705"/></g><g class="pl" data-i="3" style="--d:1"><rect x="756" y="88" width="14" height="224" rx="5" fill="#1f9d55"/></g><g class="pl" data-i="4" style="--d:1"><rect x="773" y="116" width="11" height="168" rx="5" fill="#f4f4f4"/></g></g></g></svg>
+  <div class="floor" aria-hidden="true"></div>
+</div></section>
+<section class="classes" id="classes"><div class="wrap"><h2>Four classes</h2><ul class="cl"><li><img src="img/dumbbell.webp" alt="" loading="lazy"><h3>Flex muscle</h3><p>Short sets with dumbbells. You will feel it on the stairs tomorrow.</p></li><li><img src="img/cardio.webp" alt="" loading="lazy"><h3>Cardio</h3><p>Gets your heart rate up and keeps it there.</p></li><li><img src="img/yoga.webp" alt="" loading="lazy"><h3>Basic yoga</h3><p>Breathing and stretching for people who sit all day.</p></li><li><img src="img/kettle.webp" alt="" loading="lazy"><h3>Weight lifting</h3><p>One heavy lift at a time, with someone watching your back.</p></li></ul></div></section>
+<section class="bmi" id="bmi"><div class="wrap two"><img src="img/one.webp" alt="A woman in black training clothes and pink gloves" width="576" height="1095" loading="lazy">
+  <div><h2>Your BMI</h2><p>Weight set against height. It can't tell muscle from fat, so treat it as a rough guide.</p>
+  <form id="bf"><label>Height in cm<input id="cm" type="number" inputmode="numeric" min="120" max="230" value="172"></label><label>Weight in kg<input id="w" type="number" inputmode="numeric" min="30" max="250" value="70"></label></form>
+  <p class="res" aria-live="polite"><strong id="bv"></strong> <span id="bt"></span></p><div class="scale" aria-hidden="true"><i id="pt"></i></div><p class="sm">15<span>18.5</span><span>25</span><span>40</span></p></div></div></section>
+<section class="plans" id="plans"><div class="wrap"><h2>Three plans</h2><div id="filter" role="group" aria-label="Filter the plans"></div><ul id="list"></ul></div></section>
+</main>
+<footer><div class="wrap foot">
+<div><h2>See you Monday</h2></div>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your plan</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="script.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>

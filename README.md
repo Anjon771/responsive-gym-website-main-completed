@@ -1,14 +1,20 @@
-#  💪 Responsive Gym Website Design
-## [Watch it on youtube](https://youtu.be/ddaY0rHqMxM)
-### 💪 Responsive Gym Website Design
+# Berotot
 
-- Responsive Gym Website Design Using HTML CSS & JavaScript
-- Contains animations when scrolling.
-- Includes a form to calculate body mass index.
-- Includes a form to send emails.
-- Developed first with the Mobile First methodology, then for desktop.
-- Compatible with all mobile devices and with a beautiful and pleasant user interface.
+A gym site with a BMI calculator, three plans and a barbell that gets heavier as you scroll. It works on phones and computers.
 
-💙 Join the channel to see more videos like this. [Bedimcode](https://www.youtube.com/c/Bedimcode)
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-![preview img](/preview.png)
+## Run it
+
+Open `index.html` in a browser. There is nothing to install.
+
+## Change it
+
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
+
+This is a demo. Orders are not sent anywhere.
+
+## Source
+
+Started from [responsive-gym-website](https://github.com/bedimcode/responsive-gym-website) by Bedimcode. The page, styles and scripts were rewritten; the images come from the original.
